@@ -1,0 +1,20 @@
+{
+  "name": "docusite",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/toresoft/DocuSite#readme",
+  "bugs": {
+    "url": "https://github.com/toresoft/DocuSite/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/toresoft/DocuSite.git"
+  },
+  "license": "ISC",
+  "author": "Salvatore Moi",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
